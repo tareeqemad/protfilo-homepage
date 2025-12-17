@@ -1,0 +1,55 @@
+// src/scss/blocks/_button.scss
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: v.$radius-full;
+  border: 1px solid transparent;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition:
+          transform 150ms ease,
+          box-shadow 150ms ease,
+          background-color 150ms ease,
+          border-color 150ms ease,
+          color 150ms ease;
+  box-shadow: v.$shadow-soft;
+  background: v.$color-primary;
+  color: #ffffff;
+
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: 0 20px 45px rgba(59, 130, 246, 0.65);
+  }
+
+  &:focus-visible {
+    @include m.focus-ring;
+  }
+
+  &--primary {
+    background: linear-gradient(to right, v.$color-primary, #2563eb);
+  }
+
+  &--secondary {
+    background: v.$color-secondary;
+    box-shadow: 0 18px 45px rgba(236, 72, 153, 0.6);
+  }
+
+  &--outline {
+    background: transparent;
+    border-color: v.$color-primary;
+    color: v.$color-primary;
+    box-shadow: none;
+
+    &:hover,
+    &:focus-visible {
+      background: v.$color-primary-soft;
+    }
+  }
+}

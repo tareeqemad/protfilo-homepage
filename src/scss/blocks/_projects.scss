@@ -1,0 +1,46 @@
+// src/scss/blocks/_projects.scss
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+.projects {
+  padding-block: 4rem 4.5rem;
+
+  &__inner {
+    @include m.container;
+  }
+
+  &__header {
+    max-width: 40rem;
+    margin-bottom: 2rem;
+  }
+
+  &__title {
+    font-size: 1.7rem;
+    margin-bottom: 0.4rem;
+  }
+
+  &__subtitle {
+    color: v.$color-text-muted;
+    font-size: 0.95rem;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.25rem;
+
+    @include m.respond(lg) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include m.respond(md) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  &__cta {
+    display: flex;
+    justify-content: center;
+  }
+}

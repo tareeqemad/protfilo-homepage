@@ -1,0 +1,271 @@
+// src/scss/blocks/_header.scss
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+.site-header {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(18px);
+  background: linear-gradient(
+                  to bottom,
+                  rgba(15, 23, 42, 0.98),
+                  rgba(15, 23, 42, 0.9),
+                  transparent
+  ),
+  transparent;
+  transition:
+          background-color 180ms ease,
+          box-shadow 180ms ease,
+          padding 180ms ease,
+          transform 150ms ease;
+
+  // Overlay for mobile menu
+  &__overlay {
+    display: none;
+
+    @include m.respond(md) {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(4px);
+      z-index: 35;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition:
+              opacity 300ms ease,
+              visibility 300ms ease;
+    }
+
+    &--active {
+      @include m.respond(md) {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
+  }
+
+  &__inner {
+    @include m.container;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 0.75rem;
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  &__logo {
+    width: 2rem;
+    height: 2rem;
+    border-radius: v.$radius-full;
+    background: radial-gradient(circle at 20% 20%, #3b82f6, #0f172a);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #f9fafb;
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.8);
+  }
+
+  &__name {
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    font-size: 0.95rem;
+  }
+
+  &__nav {
+    @include m.respond(md) {
+      position: fixed;
+      inset-inline: 0;
+      top: 0;
+      bottom: 0;
+      background: rgba(2, 6, 23, 0.98);
+      backdrop-filter: blur(20px);
+      transform: translateX(100%);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition:
+              opacity 300ms ease,
+              transform 300ms cubic-bezier(0.4, 0, 0.2, 1),
+              visibility 300ms ease;
+      z-index: 40;
+      overflow-y: auto;
+      padding-top: 4.5rem;
+    }
+
+    &--open {
+      @include m.respond(md) {
+        opacity: 1;
+        transform: translateX(0);
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
+  }
+
+  &__nav-list {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    font-size: 0.9rem;
+
+    @include m.respond(md) {
+      flex-direction: column;
+      padding: 1.5rem 1.5rem 2rem;
+      align-items: stretch;
+      gap: 0;
+    }
+  }
+
+  &__nav-item {
+    @include m.respond(md) {
+      width: 100%;
+      border-bottom: 1px solid rgba(31, 41, 55, 0.5);
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+
+  &__nav-link {
+    position: relative;
+    color: v.$color-text-muted;
+    transition:
+            color 150ms ease,
+            transform 150ms ease,
+            background-color 150ms ease,
+            padding 150ms ease;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -0.25rem;
+      width: 0;
+      height: 2px;
+      border-radius: v.$radius-full;
+      background: linear-gradient(to right, v.$color-primary, v.$color-secondary);
+      transition: width 150ms ease;
+    }
+
+    @include m.respond(md) {
+      display: block;
+      padding: 1rem 1.25rem;
+      border-radius: 0.5rem;
+      font-size: 1rem;
+      font-weight: 500;
+
+      &::after {
+        display: none;
+      }
+
+      &:hover,
+      &:focus-visible {
+        background: rgba(59, 130, 246, 0.1);
+        color: v.$color-primary;
+        transform: translateX(4px);
+      }
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: v.$color-text;
+      transform: translateY(-1px);
+
+      &::after {
+        width: 100%;
+      }
+    }
+
+    &:focus-visible {
+      @include m.focus-ring;
+    }
+  }
+
+  &__toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid v.$color-border;
+    border-radius: v.$radius-full;
+    padding: 0.5rem 0.65rem;
+    cursor: pointer;
+    position: relative;
+    z-index: 50;
+    transition:
+            background-color 150ms ease,
+            border-color 150ms ease,
+            transform 120ms ease;
+
+    @include m.respond(md) {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      justify-content: center;
+      align-items: center;
+    }
+
+    &:hover,
+    &:focus-visible {
+      background: rgba(15, 23, 42, 0.9);
+      border-color: v.$color-primary;
+      transform: translateY(-1px);
+    }
+
+    &:focus-visible {
+      @include m.focus-ring;
+    }
+  }
+
+  &__toggle-bar {
+    width: 1.2rem;
+    height: 2px;
+    border-radius: v.$radius-full;
+    background: #e5e7eb;
+    transition:
+            transform 300ms cubic-bezier(0.4, 0, 0.2, 1),
+            opacity 300ms ease,
+            background-color 150ms ease;
+  }
+
+  // Animate toggle button when menu is open
+  &__toggle[aria-expanded="true"] {
+    .site-header__toggle-bar {
+      &:nth-child(1) {
+        transform: translateY(0.35rem) rotate(45deg);
+      }
+      &:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+      }
+      &:nth-child(3) {
+        transform: translateY(-0.35rem) rotate(-45deg);
+      }
+    }
+  }
+
+  &--shrink {
+    background: rgba(15, 23, 42, 0.98);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.85);
+
+    .site-header__inner {
+      padding-block: 0.45rem;
+    }
+
+    .site-header__logo {
+      width: 1.7rem;
+      height: 1.7rem;
+      box-shadow: 0 10px 22px rgba(37, 99, 235, 0.75);
+    }
+  }
+}

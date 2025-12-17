@@ -1,0 +1,17 @@
+// src/scss/blocks/_footer.scss
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+.site-footer {
+  background: v.$color-footer-bg;
+  padding-block: 1.5rem;
+  border-top: 1px solid rgba(31, 41, 55, 0.9);
+  margin-top: 2rem;
+
+  &__inner {
+    @include m.container;
+    text-align: center;
+    font-size: 0.85rem;
+    color: v.$color-text-muted;
+  }
+}

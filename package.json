@@ -1,0 +1,12 @@
+{
+  "name": "tareq_homepage",
+  "version": "1.0.0",
+  "description": "Portfolio homepage project",
+  "scripts": {
+    "build": "sass src/scss/main.scss dist/main.css --no-source-map --style=compressed",
+    "watch": "sass --watch src/scss/main.scss:dist/main.css --style=expanded"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}

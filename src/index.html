@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tareq | Web Development Portfolio</title>
+    <meta
+            name="description"
+            content="Portfolio homepage for Tareq, a web developer specializing in PHP, Laravel, and modern frontend."
+    />
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tareq | Web Development Portfolio" />
+    <meta property="og:description" content="Portfolio homepage for Tareq, a web developer specializing in PHP, Laravel, and modern frontend." />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tareq | Web Development Portfolio" />
+    <meta name="twitter:description" content="Portfolio homepage for Tareq, a web developer specializing in PHP, Laravel, and modern frontend." />
+
+    <link rel="stylesheet" href="../dist/main.css" />
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="site-header" id="top">
+    <div class="site-header__overlay" id="menu-overlay" aria-hidden="true"></div>
+    <div class="site-header__inner">
+        <a href="#top" class="site-header__brand">
+            <span class="site-header__logo" aria-hidden="true">T</span>
+            <span class="site-header__name">Tareq</span>
+        </a>
+
+        <button
+                class="site-header__toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+        >
+            <span class="site-header__toggle-bar"></span>
+            <span class="site-header__toggle-bar"></span>
+            <span class="site-header__toggle-bar"></span>
+        </button>
+
+        <nav
+                class="site-header__nav"
+                id="primary-nav"
+                aria-label="Primary navigation"
+        >
+            <ul class="site-header__nav-list">
+                <li class="site-header__nav-item">
+                    <a class="site-header__nav-link" href="#projects">Projects</a>
+                </li>
+                <li class="site-header__nav-item">
+                    <a class="site-header__nav-link" href="#skills">Skills</a>
+                </li>
+                <li class="site-header__nav-item">
+                    <a class="site-header__nav-link" href="#resume">Resume</a>
+                </li>
+                <li class="site-header__nav-item">
+                    <a class="site-header__nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main-content">
+    <!-- Intro Banner -->
+    <section class="intro-banner" aria-labelledby="intro-title">
+        <div class="intro-banner__overlay"></div>
+        <div class="intro-banner__content">
+            <div class="intro-banner__profile">
+                <div class="intro-banner__image-wrapper">
+                        <img
+                            src="./img/profile.jpg"
+                            alt="Portrait of Tareq, web developer"
+                            class="intro-banner__image"
+                            loading="eager"
+                    />
+                </div>
+            </div>
+            <div class="intro-banner__text">
+                <h1 id="intro-title" class="intro-banner__title">
+                    Tareq's Web Development Portfolio
+                </h1>
+                <p class="intro-banner__description">
+                    I’m a web developer focused on building clean, responsive, and
+                    accessible experiences using PHP, Laravel, and modern frontend
+                    tooling. This homepage is a snapshot of what I love to build.
+                </p>
+                <div class="intro-banner__actions">
+                    <a href="#projects" class="btn btn--primary">
+                        View Latest Projects
+                    </a>
+                    <a href="#contact" class="btn btn--secondary">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Projects -->
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+        <div class="projects__inner">
+            <header class="projects__header">
+                <h2 id="projects-title" class="projects__title">Latest Projects</h2>
+                <p class="projects__subtitle">
+                    A selection of recent work that highlights my skills in frontend and backend development.
+                </p>
+            </header>
+
+            <div class="projects__grid">
+                <article class="project-card">
+                    <div class="project-card__image-wrapper">
+                        <img
+                                src="./img/project-1.jpg"
+                                alt="Screenshot of a responsive portfolio website"
+                                class="project-card__image"
+                                loading="lazy"
+                        />
+                    </div>
+                    <div class="project-card__body">
+                        <h3 class="project-card__title">Responsive Portfolio</h3>
+                        <p class="project-card__description">
+                            A fully responsive personal portfolio built with semantic HTML, SCSS, and BEM, optimized for performance and accessibility.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card__image-wrapper">
+                        <img
+                                src="./img/project-2.jpg"
+                                alt="Screenshot of a dashboard web application"
+                                class="project-card__image"
+                                loading="lazy"
+                        />
+                    </div>
+                    <div class="project-card__body">
+                        <h3 class="project-card__title">Admin Dashboard</h3>
+                        <p class="project-card__description">
+                            A Laravel-powered dashboard with reusable components, data tables, and role-based access control.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card__image-wrapper">
+                        <img
+                                src="./img/project-3.jpg"
+                                alt="Screenshot of an e-commerce product page"
+                                class="project-card__image"
+                                loading="lazy"
+                        />
+                    </div>
+                    <div class="project-card__body">
+                        <h3 class="project-card__title">E-Commerce UI</h3>
+                        <p class="project-card__description">
+                            A modern product page with filterable listings, custom UI components, and smooth micro-interactions.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="projects__cta">
+                <a href="#projects" class="btn btn--outline">
+                    View All Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <div class="skills__container">
+
+            <h2 class="skills__title">Skills</h2>
+            <p class="skills__subtitle">
+                A snapshot of the technologies and tools I use to build fast, reliable applications.
+            </p>
+
+            <div class="skills__grid">
+
+                <div class="skills__card">
+                    <h3 class="skills__card-title">Backend</h3>
+                    <ul class="skills__list">
+                        <li>PHP 7/8</li>
+                        <li>Laravel</li>
+                        <li>CodeIgniter 3</li>
+                        <li>RESTful APIs</li>
+                    </ul>
+                </div>
+
+                <div class="skills__card">
+                    <h3 class="skills__card-title">Database</h3>
+                    <ul class="skills__list">
+                        <li>Oracle</li>
+                        <li>MySQL</li>
+                        <li>Query optimization</li>
+                        <li>Migrations & schema design</li>
+                    </ul>
+                </div>
+
+                <div class="skills__card">
+                    <h3 class="skills__card-title">Frontend</h3>
+                    <ul class="skills__list">
+                        <li>HTML5 & semantic markup</li>
+                        <li>CSS3 / SCSS / BEM</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>jQuery</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume" class="resume" aria-labelledby="resume-title">
+        <div class="resume__inner">
+            <div class="resume__content">
+                <h2 id="resume-title" class="resume__title">Resume</h2>
+                <p class="resume__text">
+                    Interested in the full story? My resume covers professional experience,
+                    technical skills, and education in more detail.
+                </p>
+                <ul class="resume__highlights">
+                    <li class="resume__highlight">Experience in building CRUD business systems.</li>
+                    <li class="resume__highlight">Strong focus on clean, maintainable code.</li>
+                    <li class="resume__highlight">Comfortable working with both legacy and modern stacks.</li>
+                </ul>
+                <a
+                        class="btn btn--outline resume__button"
+                        href="./docs/Tareq-Resume.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                >
+                    Download Resume (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="contact__inner">
+            <div class="contact__intro">
+                <h2 id="contact-title" class="contact__title">Contact</h2>
+                <p class="contact__text">
+                    Have a project in mind or just want to say hello? Send a message and I’ll get back to you as soon as I can.
+                </p>
+            </div>
+
+            <form class="contact__form" id="contact-form" action="#" method="post" novalidate>
+                <div class="contact__field-group">
+                    <label class="contact__label" for="name">Name</label>
+                    <input
+                            class="contact__input"
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                    />
+                </div>
+
+                <div class="contact__field-group">
+                    <label class="contact__label" for="email">Email</label>
+                    <input
+                            class="contact__input"
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                    />
+                </div>
+
+                <div class="contact__field-group">
+                    <label class="contact__label" for="message">Message</label>
+                    <textarea
+                            class="contact__textarea"
+                            id="message"
+                            name="message"
+                            rows="4"
+                            required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--primary contact__submit">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <p class="site-footer__copy">
+            &copy; Tareq 2025. All rights reserved.
+        </p>
+    </div>
+</footer>
+
+<script>
+    // Smooth scrolling
+    document.documentElement.style.scrollBehavior = 'smooth';
+
+    // Shrink header on scroll + mobile menu toggle (accessible)
+    (function () {
+        const header = document.querySelector('.site-header');
+        const toggle = document.querySelector('.site-header__toggle');
+        const nav = document.querySelector('.site-header__nav');
+        const overlay = document.getElementById('menu-overlay');
+        const navLinks = document.querySelectorAll('.site-header__nav-link');
+        const body = document.body;
+
+        function openMenu() {
+            nav.classList.add('site-header__nav--open');
+            if (overlay) overlay.classList.add('site-header__overlay--active');
+            toggle.setAttribute('aria-expanded', 'true');
+            if (overlay) overlay.setAttribute('aria-hidden', 'false');
+            body.style.overflow = 'hidden'; // Prevent body scroll when menu is open
+        }
+
+        function closeMenu() {
+            nav.classList.remove('site-header__nav--open');
+            if (overlay) overlay.classList.remove('site-header__overlay--active');
+            toggle.setAttribute('aria-expanded', 'false');
+            if (overlay) overlay.setAttribute('aria-hidden', 'true');
+            body.style.overflow = ''; // Restore body scroll
+        }
+
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 10) {
+                header.classList.add('site-header--shrink');
+            } else {
+                header.classList.remove('site-header--shrink');
+            }
+        });
+
+        toggle.addEventListener('click', function () {
+            const isOpen = nav.classList.contains('site-header__nav--open');
+            if (isOpen) {
+                closeMenu();
+            } else {
+                openMenu();
+            }
+        });
+
+        // Close mobile menu when clicking overlay
+        if (overlay) {
+            overlay.addEventListener('click', closeMenu);
+        }
+
+        // Close mobile menu when clicking a nav link
+        navLinks.forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // Close menu on escape key
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && nav.classList.contains('site-header__nav--open')) {
+                closeMenu();
+            }
+        });
+
+        // Close menu on window resize (if resizing to desktop)
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 768 && nav.classList.contains('site-header__nav--open')) {
+                closeMenu();
+            }
+        });
+    })();
+
+    // Contact form validation and handling
+    (function () {
+        const form = document.getElementById('contact-form');
+        if (!form) return;
+
+        const nameInput = document.getElementById('name');
+        const emailInput = document.getElementById('email');
+        const messageInput = document.getElementById('message');
+
+        function showError(input, message) {
+            const fieldGroup = input.closest('.contact__field-group');
+            let errorElement = fieldGroup.querySelector('.contact__error');
+            
+            if (!errorElement) {
+                errorElement = document.createElement('span');
+                errorElement.className = 'contact__error';
+                fieldGroup.appendChild(errorElement);
+            }
+            
+            errorElement.textContent = message;
+            input.classList.add('contact__input--error');
+        }
+
+        function clearError(input) {
+            const fieldGroup = input.closest('.contact__field-group');
+            const errorElement = fieldGroup.querySelector('.contact__error');
+            
+            if (errorElement) {
+                errorElement.remove();
+            }
+            
+            input.classList.remove('contact__input--error');
+        }
+
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            let isValid = true;
+
+            // Clear previous errors
+            [nameInput, emailInput, messageInput].forEach(input => clearError(input));
+
+            // Validate name
+            if (!nameInput.value.trim()) {
+                showError(nameInput, 'Name is required');
+                isValid = false;
+            } else if (nameInput.value.trim().length < 2) {
+                showError(nameInput, 'Name must be at least 2 characters');
+                isValid = false;
+            }
+
+            // Validate email
+            if (!emailInput.value.trim()) {
+                showError(emailInput, 'Email is required');
+                isValid = false;
+            } else if (!validateEmail(emailInput.value.trim())) {
+                showError(emailInput, 'Please enter a valid email address');
+                isValid = false;
+            }
+
+            // Validate message
+            if (!messageInput.value.trim()) {
+                showError(messageInput, 'Message is required');
+                isValid = false;
+            } else if (messageInput.value.trim().length < 10) {
+                showError(messageInput, 'Message must be at least 10 characters');
+                isValid = false;
+            }
+
+            if (isValid) {
+                // Here you would normally send the form data to a server
+                // For now, we'll just show a success message
+                const submitButton = form.querySelector('.contact__submit');
+                const originalText = submitButton.textContent;
+                submitButton.textContent = 'Message Sent!';
+                submitButton.disabled = true;
+                
+                // Reset form after 2 seconds
+                setTimeout(() => {
+                    form.reset();
+                    submitButton.textContent = originalText;
+                    submitButton.disabled = false;
+                }, 2000);
+            }
+        });
+
+        // Real-time validation feedback
+        nameInput.addEventListener('blur', function () {
+            if (this.value.trim() && this.value.trim().length < 2) {
+                showError(this, 'Name must be at least 2 characters');
+            }
+        });
+
+        emailInput.addEventListener('blur', function () {
+            if (this.value.trim() && !validateEmail(this.value.trim())) {
+                showError(this, 'Please enter a valid email address');
+            }
+        });
+
+        messageInput.addEventListener('blur', function () {
+            if (this.value.trim() && this.value.trim().length < 10) {
+                showError(this, 'Message must be at least 10 characters');
+            }
+        });
+
+        // Clear errors on input
+        [nameInput, emailInput, messageInput].forEach(input => {
+            input.addEventListener('input', function () {
+                if (this.classList.contains('contact__input--error')) {
+                    clearError(this);
+                }
+            });
+        });
+    })();
+</script>
+</body>
+</html>
